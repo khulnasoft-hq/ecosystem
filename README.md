@@ -4,7 +4,7 @@
 
 # KhulnaSoft Ecosystem Registry
 
-The centralized catalog of every project across the [KhulnaSoft open-source org](https://github.com/khulnasoft) — **1,100+ repositories** classified, indexed, and mapped to commercial products.
+The centralized catalog of every project across the KhulnaSoft GitHub organizations — **[khulnasoft](https://github.com/khulnasoft) · [CVEDB](https://github.com/cvedb) · [netbpf](https://github.com/netbpf)** — **1,300+ repositories** classified, indexed, and mapped to commercial products.
 
 </div>
 
@@ -20,7 +20,7 @@ The centralized catalog of every project across the [KhulnaSoft open-source org]
 
 ## 🗺️ Ecosystem at a glance
 
-- **862 original projects** · 254 forks · 85 active in last 90 days
+- **982 original projects** · 326 forks · 98 active in last 90 days
 - Top languages: Go, Python, TypeScript, JavaScript, Rust, Shell
 - Categories: security, AI/ML, runtime & infra, data, devtools, web, embedded/IoT, mobile, blockchain, research
 
