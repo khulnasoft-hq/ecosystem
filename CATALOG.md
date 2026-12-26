@@ -1,8 +1,8 @@
 # KhulnaSoft Ecosystem Catalog
 
-> Auto-generated 2026-12-26 · 1308 repositories across 3 GitHub organizations
+> Auto-generated 2026-12-26 · 1447 repositories across 9 GitHub organizations
 
-Orgs covered: [cvedb](https://github.com/cvedb), [khulnasoft](https://github.com/khulnasoft), [netbpf](https://github.com/netbpf)
+Orgs covered: [CtxOS](https://github.com/CtxOS), [cvedb](https://github.com/cvedb), [gpt-computer](https://github.com/gpt-computer), [iscexpo](https://github.com/iscexpo), [khulnasoft](https://github.com/khulnasoft), [netbpf](https://github.com/netbpf), [nrelab](https://github.com/nrelab), [octotask](https://github.com/octotask), [rust-sdk](https://github.com/rust-sdk)
 
 Machine-readable full index: [`catalog.json`](catalog.json)
 
@@ -10,10 +10,10 @@ Machine-readable full index: [`catalog.json`](catalog.json)
 
 | Metric | Count |
 |---|---|
-| Total repositories | 1308 |
-| Original projects | 982 |
-| Forks / mirrors | 326 |
-| Active (last 90 days) | 98 |
+| Total repositories | 1447 |
+| Original projects | 1092 |
+| Forks / mirrors | 355 |
+| Active (last 90 days) | 164 |
 | Archived | 19 |
 
 ### Repositories by org
@@ -22,21 +22,27 @@ Machine-readable full index: [`catalog.json`](catalog.json)
 |---|---|---|
 | [khulnasoft](https://github.com/khulnasoft) | 1116 | 862 |
 | [cvedb](https://github.com/cvedb) | 170 | 111 |
+| [nrelab](https://github.com/nrelab) | 51 | 47 |
+| [octotask](https://github.com/octotask) | 38 | 27 |
+| [CtxOS](https://github.com/CtxOS) | 25 | 18 |
 | [netbpf](https://github.com/netbpf) | 22 | 9 |
+| [gpt-computer](https://github.com/gpt-computer) | 20 | 13 |
+| [iscexpo](https://github.com/iscexpo) | 3 | 3 |
+| [rust-sdk](https://github.com/rust-sdk) | 2 | 2 |
 
 ### By category (originals)
 
 | Category | Repos |
 |---|---|
-| uncategorized | 592 |
-| devtools | 86 |
-| runtime-infra | 83 |
-| security | 71 |
-| ai-ml | 44 |
-| embedded-iot | 31 |
-| data | 27 |
-| web-frontend | 25 |
-| docs-templates | 9 |
+| uncategorized | 651 |
+| devtools | 104 |
+| runtime-infra | 86 |
+| security | 72 |
+| ai-ml | 55 |
+| embedded-iot | 39 |
+| data | 29 |
+| web-frontend | 28 |
+| docs-templates | 14 |
 | research | 6 |
 | blockchain | 5 |
 | mobile | 3 |
@@ -45,16 +51,16 @@ Machine-readable full index: [`catalog.json`](catalog.json)
 
 | Language | Repos |
 |---|---|
-| Unknown | 324 |
-| Go | 209 |
-| Python | 198 |
-| TypeScript | 147 |
-| Shell | 86 |
-| JavaScript | 85 |
-| Rust | 37 |
+| Unknown | 379 |
+| Python | 218 |
+| Go | 211 |
+| TypeScript | 163 |
+| Shell | 95 |
+| JavaScript | 93 |
+| Rust | 60 |
+| HTML | 29 |
 | Dockerfile | 28 |
-| HTML | 27 |
-| Jupyter Notebook | 18 |
+| Makefile | 20 |
 
 ## Flagship projects
 
@@ -168,6 +174,7 @@ Machine-readable full index: [`catalog.json`](catalog.json)
 | [Vulnogram](https://github.com/cvedb/Vulnogram) | cvedb | JavaScript | 0 | dormant |  |
 | [CVSS-Calculator](https://github.com/cvedb/CVSS-Calculator) | cvedb | JavaScript | 0 | dormant | CVSS (Common Vulnerability Scoring System) Calculator |
 | [dockerfiles](https://github.com/netbpf/dockerfiles) | netbpf | — | 0 | dormant | NETBPF - Dockerfile |
+| [FLUX](https://github.com/CtxOS/FLUX) | CtxOS | — | 0 | dormant | 🚀🛡️ Open-source secure env for enterprise AI agents & real-world tools |
 | [community](https://github.com/netbpf/community) | netbpf | Shell | 0 | dormant | NΞTBPF - Community-Powered eBPF Defense 🔥🛡️ |
 | [.github](https://github.com/netbpf/.github) | netbpf | HTML | 0 | dormant | Default Community Health Files for the NEATBPF organization on GitHub |
 | [issues](https://github.com/netbpf/issues) | netbpf | — | 0 | dormant | NΞTBPF -  Issues Tracker |
@@ -213,6 +220,7 @@ Machine-readable full index: [`catalog.json`](catalog.json)
 | [go-actors](https://github.com/khulnasoft/go-actors) | khulnasoft | Go | 1 | GoActors – A blazingly fast, lightweight, and highly scalable actor-based concur |
 | [bongonet](https://github.com/netbpf/bongonet) | netbpf | Rust | 1 | A library designed for creating high-performance, dependable, and adaptable netw |
 | [FastNode](https://github.com/khulnasoft/FastNode) | khulnasoft | Python | 0 | FastNode: A Neuro-Graphic Self-Learnable Engine for Cognitive GUI Automation |
+| [serve](https://github.com/gpt-computer/serve) | gpt-computer | Python | 0 | An AI-native framework for building, connecting, and deploying intelligent servi |
 | [hamibot](https://github.com/cvedb/hamibot) | cvedb | Java | 0 |  |
 | [nextshell](https://github.com/khulnasoft/nextshell) | khulnasoft | Rust | 0 | NextShell leverages web technologies to provide a fast, customizable, and multi- |
 | [runtime-edge](https://github.com/khulnasoft/runtime-edge) | khulnasoft | Rust | 0 | A server based on Deno runtime, capable of running JavaScript, TypeScript, and W |
@@ -224,7 +232,6 @@ Machine-readable full index: [`catalog.json`](catalog.json)
 | [polyglot-benchmark](https://github.com/khulnasoft/polyglot-benchmark) | khulnasoft | C++ | 0 |  |
 | [meshmap-snapshot](https://github.com/khulnasoft/meshmap-snapshot) | khulnasoft | JavaScript | 0 |  |
 | [copilot](https://github.com/khulnasoft/copilot) | khulnasoft | Shell | 0 |  |
-| [khulnasoft-ansible](https://github.com/khulnasoft/khulnasoft-ansible) | khulnasoft | Python | 0 |  |
 
 ## Mobile
 
@@ -248,11 +255,11 @@ Machine-readable full index: [`catalog.json`](catalog.json)
 | [ai-toolkit](https://github.com/khulnasoft/ai-toolkit) | khulnasoft | TypeScript | 0 |  |
 | [ml-station](https://github.com/khulnasoft/ml-station) | khulnasoft | Jupyter Notebook | 0 |  |
 | [ML-Lab](https://github.com/khulnasoft/ML-Lab) | khulnasoft | JavaScript | 0 |  |
+| [gpt-computer](https://github.com/gpt-computer/gpt-computer) | gpt-computer | Python | 0 |  |
 | [gpt4cli](https://github.com/khulnasoft/gpt4cli) | khulnasoft | Go | 0 |  |
 | [ml](https://github.com/khulnasoft/ml) | khulnasoft | Jupyter Notebook | 0 |  |
 | [ml-workspace](https://github.com/khulnasoft/ml-workspace) | khulnasoft | Jupyter Notebook | 0 |  |
 | [StartGPTx](https://github.com/khulnasoft/StartGPTx) | khulnasoft | Python | 0 |  |
-| [micro-ai](https://github.com/khulnasoft/micro-ai) | khulnasoft | TypeScript | 0 |  |
 
 ## Data
 
@@ -288,11 +295,11 @@ Machine-readable full index: [`catalog.json`](catalog.json)
 | [istio-service-mesh-workshop](https://github.com/khulnasoft/istio-service-mesh-workshop) | khulnasoft | — | 0 |  |
 | [k8s-node-collector](https://github.com/khulnasoft/k8s-node-collector) | khulnasoft | Go | 0 |  |
 | [dockerswarm](https://github.com/khulnasoft/dockerswarm) | khulnasoft | Python | 0 |  |
+| [awesome-collector](https://github.com/nrelab/awesome-collector) | nrelab | Python | 0 | Awesome Repository Collector for the NRE Lab knowledge-base ecosystem. |
 | [tunnel-docker-extension](https://github.com/khulnasoft/tunnel-docker-extension) | khulnasoft | TypeScript | 0 |  |
 | [dockerfile](https://github.com/khulnasoft/dockerfile) | khulnasoft | Dockerfile | 0 |  |
 | [docker-ida](https://github.com/khulnasoft/docker-ida) | khulnasoft | Python | 0 |  |
 | [khulnasoft-devops-plugin](https://github.com/khulnasoft/khulnasoft-devops-plugin) | khulnasoft | Java | 0 |  |
-| [hypervisor](https://github.com/khulnasoft/hypervisor) | khulnasoft | Go | 0 |  |
 
 ## Web Frontend
 
@@ -301,6 +308,7 @@ Machine-readable full index: [`catalog.json`](catalog.json)
 | [khulnasoft-gui-grafana](https://github.com/khulnasoft/khulnasoft-gui-grafana) | khulnasoft | TypeScript | 0 |  |
 | [nextui](https://github.com/khulnasoft/nextui) | khulnasoft | TypeScript | 0 |  |
 | [web-scan](https://github.com/khulnasoft/web-scan) | khulnasoft | — | 0 |  |
+| [template](https://github.com/octotask/template) | octotask | — | 0 | Production-grade Turborepo template for Next.js apps. |
 | [khulnasoft-ui](https://github.com/khulnasoft/khulnasoft-ui) | khulnasoft | JavaScript | 0 | khulnasoft-uikit |
 | [react-bridging-website](https://github.com/khulnasoft/react-bridging-website) | khulnasoft | TypeScript | 0 |  |
 | [getapp-ui](https://github.com/khulnasoft/getapp-ui) | khulnasoft | HTML | 0 |  |
@@ -312,7 +320,6 @@ Machine-readable full index: [`catalog.json`](catalog.json)
 | [web-packages](https://github.com/khulnasoft/web-packages) | khulnasoft | Vue | 0 |  |
 | [react-bridging](https://github.com/khulnasoft/react-bridging) | khulnasoft | TypeScript | 0 |  |
 | [web-components](https://github.com/khulnasoft/web-components) | khulnasoft | C++ | 0 |  |
-| [react-bridging-templates](https://github.com/khulnasoft/react-bridging-templates) | khulnasoft | TypeScript | 0 |  |
 
 ## Devtools
 
@@ -349,14 +356,19 @@ Machine-readable full index: [`catalog.json`](catalog.json)
 
 | Repo | Org | Lang | ★ | Description |
 |---|---|---|---|---|
+| [octotask.github.io](https://github.com/octotask/octotask.github.io) | octotask | HTML | 0 |  |
 | [cheatsheets](https://github.com/khulnasoft/cheatsheets) | khulnasoft | SCSS | 0 |  |
+| [nrelab.github.io](https://github.com/nrelab/nrelab.github.io) | nrelab | TypeScript | 0 |  |
 | [deepstack-tutorials](https://github.com/khulnasoft/deepstack-tutorials) | khulnasoft | Jupyter Notebook | 0 |  |
 | [style-guide](https://github.com/khulnasoft/style-guide) | khulnasoft | JavaScript | 0 |  |
 | [khulnasoft.github.io](https://github.com/khulnasoft/khulnasoft.github.io) | khulnasoft | HTML | 0 |  |
 | [packages-registry](https://github.com/khulnasoft/packages-registry) | khulnasoft | Go | 0 |  |
 | [.github](https://github.com/khulnasoft/.github) | khulnasoft | — | 0 |  |
 | [tunnel-plugin-index](https://github.com/khulnasoft/tunnel-plugin-index) | khulnasoft | Go | 0 |  |
+| [.github](https://github.com/iscexpo/.github) | iscexpo | — | 0 |  |
 | [.github](https://github.com/cvedb/.github) | cvedb | — | 0 |  |
+| [.github](https://github.com/octotask/.github) | octotask | — | 0 |  |
+| [ctx-plugins](https://github.com/CtxOS/ctx-plugins) | CtxOS | — | 0 | CtxAI plugins index 🚀 |
 | [reference-docs](https://github.com/khulnasoft/reference-docs) | khulnasoft | — | 0 |  |
 
 ## Uncategorized

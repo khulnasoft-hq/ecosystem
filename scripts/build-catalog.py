@@ -8,6 +8,12 @@ SOURCES = {
     '/tmp/khulnasoft-repos.json': 'khulnasoft',
     '/tmp/repos-cvedb.json': 'cvedb',
     '/tmp/repos-netbpf.json': 'netbpf',
+    '/tmp/repos-nrelab.json': 'nrelab',
+    '/tmp/repos-gpt-computer.json': 'gpt-computer',
+    '/tmp/repos-ctxos.json': 'CtxOS',
+    '/tmp/repos-rust-sdk.json': 'rust-sdk',
+    '/tmp/repos-octotask.json': 'octotask',
+    '/tmp/repos-iscexpo.json': 'iscexpo',
 }
 
 repos = []
