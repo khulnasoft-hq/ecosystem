@@ -4,7 +4,7 @@
 
 # KhulnaSoft Ecosystem Registry
 
-The centralized catalog of every project across the KhulnaSoft GitHub organizations — **[khulnasoft](https://github.com/khulnasoft) · [CVEDB](https://github.com/cvedb) · [netbpf](https://github.com/netbpf)** — **1,300+ repositories** classified, indexed, and mapped to commercial products.
+The centralized catalog of every project across the KhulnaSoft GitHub organizations — **9 KhulnaSoft GitHub orgs** (khulnasoft, cvedb, netbpf, nrelab, gpt-computer, CtxOS, rust-sdk, octotask, iscexpo) — **1,400+ repositories** classified, indexed, and mapped to commercial products.
 
 </div>
 
