@@ -1,12 +1,16 @@
 #!/usr/bin/env bash
-# refresh-catalog.sh — regenerate catalog.json + CATALOG.md from the khulnasoft org.
+# refresh-catalog.sh — regenerate catalog.json + CATALOG.md for all KhulnaSoft orgs.
 # Usage: GH_TOKEN=... bash scripts/refresh-catalog.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-gh api "orgs/khulnasoft/repos?per_page=100&type=all" --paginate \
-  --jq '.[] | {name,description,language,stargazers_count,forks_count,archived,fork,default_branch,homepage,topics,pushed_at,size,visibility}' \
-  > /tmp/khulnasoft-repos.json
+declare -A ORGS=( [khulnasoft]=/tmp/khulnasoft-repos.json [cvedb]=/tmp/repos-cvedb.json [netbpf]=/tmp/repos-netbpf.json )
+for org in "${!ORGS[@]}"; do
+  gh api "orgs/${org}/repos?per_page=100&type=all" --paginate \
+    --jq '.[] | {name,description,language,stargazers_count,forks_count,archived,fork,default_branch,homepage,topics,pushed_at,size,visibility}' \
+    > "${ORGS[$org]}"
+  echo "fetched ${org}: $(wc -l < "${ORGS[$org]}") repos"
+done
 
 python3 scripts/build-catalog.py
 
